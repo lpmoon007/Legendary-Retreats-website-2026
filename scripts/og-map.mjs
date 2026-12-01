@@ -32,7 +32,7 @@ export const OG_MAP = {
   'destinations__sierra-nevada': 'destinations/sierra-alpine-lake',
   'destinations__great-basin-desert': 'field/rovers-pyramid-lake',
   'destinations__death-valley': 'destinations/death-valley-salt-flats',
-  'destinations__sedona-arizona': 'destinations/sedona-group',
+  'destinations__sedona-arizona': 'destinations/sedona-strategy-terrace',
   'destinations__costa-rica': 'destinations/costa-rica-jungle-ridge',
   'destinations__napa-valley': 'destinations/napa-vineyard-table',
   'destinations__lake-tahoe': 'destinations/tahoe-lake-canoe',
