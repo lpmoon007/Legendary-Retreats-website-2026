@@ -28,7 +28,7 @@ export const OG_MAP = {
   // Destinations
   'destinations': 'field/sierra-peaks',
   'destinations__moab-utah': 'destinations/moab-canyon-rim',
-  'destinations__san-juan-mountains-colorado': 'field/g-img1361',
+  'destinations__san-juan-mountains-colorado': 'destinations/san-juan-snow-shelter',
   'destinations__sierra-nevada': 'destinations/sierra-alpine-lake',
   'destinations__great-basin-desert': 'field/rovers-pyramid-lake',
   'destinations__death-valley': 'destinations/death-valley-salt-flats',
