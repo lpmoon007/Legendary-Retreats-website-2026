@@ -1,10 +1,10 @@
-# robots.txt — legendary-retreats.com
+# robots.txt - legendary-retreats.com
 # Allow everything, point crawlers and AI agents to the sitemap + llms.txt.
 
 User-agent: *
 Allow: /
 
-# Major AI / answer engines — explicitly welcomed.
+# Major AI / answer engines - explicitly welcomed.
 User-agent: GPTBot
 Allow: /
 

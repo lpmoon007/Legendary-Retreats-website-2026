@@ -25,7 +25,7 @@
     <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#E0B973;">Pick your level of</span>
     <span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(22px,3vw,32px);letter-spacing:0.02em;text-transform:uppercase;color:#FBF9F4;">Legendary</span>
   </div>
-  <p style="font-size:15.5px;line-height:1.6;color:#B7AE9D;max-width:62ch;margin-bottom:36px;">Every retreat lives somewhere on two dials. Drag them. The further you push, the more a moment imprints — and the more deliberately it has to be designed. There are no wrong settings; there's only what <em>your</em> team needs.</p>
+  <p style="font-size:15.5px;line-height:1.6;color:#B7AE9D;max-width:62ch;margin-bottom:36px;">Every retreat lives somewhere on two dials. Drag them. The further you push, the more a moment imprints - and the more deliberately it has to be designed. There are no wrong settings; there's only what <em>your</em> team needs.</p>
 
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;">
     <!-- Physical dial -->
@@ -81,13 +81,13 @@ class Component extends DCLogic {
     const track = (v, c) => `linear-gradient(to right, ${c} 0%, ${c} ${v}%, #3A352E ${v}%, #3A352E 100%)`;
     const band = (v, lo, mid, hi) => v < 34 ? lo : (v < 67 ? mid : hi);
     const physLabel = band(phys,
-      "Grounded and comfortable — the work happens seated, in conversation.",
-      "Active — movement, terrain, and shared effort in the mix.",
-      "Demanding — real exertion and challenge are central to the design.");
+      "Grounded and comfortable - the work happens seated, in conversation.",
+      "Active - movement, terrain, and shared effort in the mix.",
+      "Demanding - real exertion and challenge are central to the design.");
     const emoLabel = band(emo,
-      "Measured — analytical, low-stakes, heads stay cool.",
-      "Open — honest conversation, some vulnerability, real stakes.",
-      "Profound — the kind of depth people remember for years.");
+      "Measured - analytical, low-stakes, heads stay cool.",
+      "Open - honest conversation, some vulnerability, real stakes.",
+      "Profound - the kind of depth people remember for years.");
     // combined intensity
     const score = Math.round((phys + emo) / 2);
     const tier = score < 30 ? "Steady" : score < 55 ? "Elevated" : score < 80 ? "Intense" : "Legendary";
@@ -97,16 +97,16 @@ class Component extends DCLogic {
     let zoneTitle, zoneDesc;
     if (!pHi && !eHi) {
       zoneTitle = "A focused working session, beautifully hosted.";
-      zoneDesc = "A four- or five-star setting, exceptional food, and room to think clearly. Strategy and alignment work, done well — without pushing anyone out of their comfort zone.";
+      zoneDesc = "A four- or five-star setting, exceptional food, and room to think clearly. Strategy and alignment work, done well - without pushing anyone out of their comfort zone.";
     } else if (pHi && !eHi) {
       zoneTitle = "A shared physical challenge.";
-      zoneDesc = "A summit attempt, a long trek, an off-road push. The body does the teaching — trust and resilience built through real, shared effort, with the emotional work kept lighter.";
+      zoneDesc = "A summit attempt, a long trek, an off-road push. The body does the teaching - trust and resilience built through real, shared effort, with the emotional work kept lighter.";
     } else if (!pHi && eHi) {
       zoneTitle = "Deep, honest work in a safe place.";
-      zoneDesc = "Comfortable surroundings, low physical demand — and conversations that go where they normally never do. Trust, candor, and the things that go unsaid, finally said.";
+      zoneDesc = "Comfortable surroundings, low physical demand - and conversations that go where they normally never do. Trust, candor, and the things that go unsaid, finally said.";
     } else {
       zoneTitle = "A full immersion. The deep end.";
-      zoneDesc = "Physical adversity and emotional depth, together — a remote, demanding environment where a team is stripped to its essentials and rebuilt. This is bespoke territory, and it changes people.";
+      zoneDesc = "Physical adversity and emotional depth, together - a remote, demanding environment where a team is stripped to its essentials and rebuilt. This is bespoke territory, and it changes people.";
     }
     return {
       phys, emo,

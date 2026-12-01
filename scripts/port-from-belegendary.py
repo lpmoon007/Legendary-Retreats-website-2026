@@ -1115,6 +1115,9 @@ def port(bl_repo):
 </html>
 '''
         doc = fix_prices(doc)
+        # House style: no em dashes in published copy; use a spaced hyphen.
+        doc = re.sub(r'[ \t]*(?:\u2014|&mdash;|&#8212;)[ \t]*', ' - ', doc)
+        doc = re.sub(r'(>|\n) - ', r'\1- ', doc)
         dest = OUT if url else ROOT / '_src' / '_port'  # section sources aren't published
         dest.mkdir(parents=True, exist_ok=True)
         (dest / f'{name}.dc.html').write_text(doc)
