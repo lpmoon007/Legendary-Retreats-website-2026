@@ -10,7 +10,7 @@ export const OG_MAP = {
   'home': 'field/team-desert-tea',
   'destinations__colorado': 'destinations/colorado-aspen-trail',
   'destinations__vail-colorado': 'destinations/vail-gore-range',
-  'destinations__utah': 'field/new-img-5612',
+  'destinations__utah': 'destinations/utah-slot-canyon',
   'destinations__alaska': 'field/remote-lodge-aerial',
   'destinations__alula-saudi-arabia': 'destinations/alula-dusk',
   'destinations__british-virgin-islands': 'sailing/day-sail',
