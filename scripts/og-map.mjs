@@ -11,7 +11,7 @@ export const OG_MAP = {
   'destinations__colorado': 'destinations/colorado-aspen-trail',
   'destinations__vail-colorado': 'destinations/vail-gore-range',
   'destinations__utah': 'destinations/utah-slot-canyon',
-  'destinations__alaska': 'field/remote-lodge-aerial',
+  'destinations__alaska': 'destinations/alaska-lakeshore-fire',
   'destinations__alula-saudi-arabia': 'destinations/alula-dusk',
   'destinations__british-virgin-islands': 'sailing/day-sail',
   'destinations__arizona': 'destinations/arizona-sonoran-debrief',
