@@ -58,10 +58,10 @@
 <main id="main">
 
   <!-- HERO -->
-  <section style="position:relative;overflow:hidden;background:#0E0D0B;color:#EFE9DD;min-height:min(78vh,720px);display:flex;align-items:flex-end;">
-    <img class="co-split" src="assets/sailing/day-sail.webp" alt="A leadership team sailing a yacht together on open water" width="1916" height="821" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% center;">
-    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,13,11,.3) 0%,rgba(14,13,11,.08) 35%,rgba(14,13,11,.6) 70%,rgba(14,13,11,.92) 100%);"></div>
-    <div class="co-pad" style="position:relative;max-width:1240px;margin:0 auto;padding:120px 40px 56px;width:100%;">
+  <section class="bv-hero" style="position:relative;overflow:hidden;background:#0E0D0B;color:#EFE9DD;min-height:min(78vh,720px);display:flex;align-items:flex-end;">
+    <style>.bv-hero__img{position:absolute;top:0;right:0;height:100%;width:60%;object-fit:cover;object-position:80% 50%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 12%);mask-image:linear-gradient(90deg,transparent 0%,#000 12%)}.bv-hero h1{text-shadow:none!important}@media (min-width:861px){.bv-hero h1{max-width:12ch!important}.bv-hero h1 + p{max-width:40ch!important}}@media (max-width:860px){.bv-hero{flex-direction:column;align-items:stretch!important;min-height:0!important}.bv-hero__img{position:static;order:2;width:100%;height:auto;aspect-ratio:3/2;object-position:50% 50%;-webkit-mask-image:none;mask-image:none}.bv-hero__in{padding:110px 20px 28px!important}}</style>
+    <img class="bv-hero__img" src="/assets/destinations/bvi-headland-anchorage.webp" srcset="/assets/destinations/bvi-headland-anchorage-800w.webp 800w, /assets/destinations/bvi-headland-anchorage.webp 1536w" sizes="(max-width:860px) 100vw, 60vw" width="1536" height="1024" alt="A leadership team talking on a rocky headland in the British Virgin Islands, their sailing catamaran at anchor in the turquoise bay below" fetchpriority="high" decoding="async">
+    <div class="co-pad bv-hero__in" style="position:relative;max-width:1240px;margin:0 auto;padding:120px 40px 56px;width:100%;">
       <a href="/destinations/" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(239,233,221,.78);">&larr; All destinations</a>
       <div style="font-weight:700;font-size:12.5px;letter-spacing:0.18em;text-transform:uppercase;color:#E0B973;margin:20px 0 14px;">British Virgin Islands &middot; Liveaboard sailing</div>
       <h1 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(38px,5.6vw,72px);text-shadow:0 2px 30px rgba(0,0,0,.35);line-height:1.04;letter-spacing:-0.02em;max-width:18ch;color:#FBF9F4;">Sailing retreats in the British Virgin Islands.</h1>
@@ -79,6 +79,11 @@
       <div><p style="font-size:17px;line-height:1.75;color:#403B33;margin-bottom:16px;">On a boat, nobody can wait out a decision in a meeting. Sails need trimming, a course needs setting, and a crew that does not communicate sees the result immediately. The British Virgin Islands give that lesson the right setting: sheltered water inside the Sir Francis Drake Channel, short passages between anchorages, and evenings at anchor for the conversation the day earned.</p><p style="font-size:17px;line-height:1.75;color:#403B33;margin-bottom:16px;">Professional captains and crew run the boats and keep everyone safe; your team does the work. Everyone wears a flotation device, and nobody needs to know how to sail or swim. This is a format, not the product. If sailing serves your outcome, the BVI is one of the best places in the world to do it. If not, we will tell you.</p></div>
     </div>
   </section>
+
+  <figure style="max-width:1000px;margin:0 auto 64px;padding:0 40px;">
+    <img src="/assets/sailing/day-sail.webp" srcset="/assets/sailing/day-sail-800w.webp 800w, /assets/sailing/day-sail-1280w.webp 1280w, /assets/sailing/day-sail.webp 1916w" sizes="(max-width:1000px) 100vw, 920px" width="1916" height="821" alt="A leadership team sailing a yacht together on open water" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px;display:block;">
+    <figcaption style="margin-top:10px;font-size:14px;color:#6B5E58;">The crew runs the boat safely; the team does the work.</figcaption>
+  </figure>
 
   <!-- WHAT IT BUILDS -->
   <section style="background:#F4EFE5;border-top:1px solid #DED7C9;border-bottom:1px solid #DED7C9;">

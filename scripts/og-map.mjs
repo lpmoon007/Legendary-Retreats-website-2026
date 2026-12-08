@@ -13,7 +13,7 @@ export const OG_MAP = {
   'destinations__utah': 'destinations/utah-slot-canyon',
   'destinations__alaska': 'destinations/alaska-lakeshore-fire',
   'destinations__alula-saudi-arabia': 'destinations/alula-dusk',
-  'destinations__british-virgin-islands': 'sailing/day-sail',
+  'destinations__british-virgin-islands': 'destinations/bvi-headland-anchorage',
   'destinations__arizona': 'destinations/arizona-sonoran-debrief',
   'executive-immersion__las-vegas': 'destinations/las-vegas-mojave-outlook',
   'ways-to-work-together': 'field/luxury-lodge-sunset',
