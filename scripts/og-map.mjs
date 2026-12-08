@@ -30,7 +30,7 @@ export const OG_MAP = {
   'destinations__moab-utah': 'destinations/moab-canyon-rim',
   'destinations__san-juan-mountains-colorado': 'destinations/san-juan-snow-shelter',
   'destinations__sierra-nevada': 'destinations/sierra-alpine-lake',
-  'destinations__great-basin-desert': 'field/rovers-pyramid-lake',
+  'destinations__great-basin-desert': 'destinations/great-basin-two-track',
   'destinations__death-valley': 'destinations/death-valley-salt-flats',
   'destinations__sedona-arizona': 'destinations/sedona-strategy-terrace',
   'destinations__costa-rica': 'destinations/costa-rica-jungle-ridge',
