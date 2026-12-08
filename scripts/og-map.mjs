@@ -15,7 +15,7 @@ export const OG_MAP = {
   'destinations__alula-saudi-arabia': 'destinations/alula-dusk',
   'destinations__british-virgin-islands': 'sailing/day-sail',
   'destinations__arizona': 'destinations/arizona-sonoran-debrief',
-  'executive-immersion__las-vegas': 'offroad/las-vegas/lv-vista',
+  'executive-immersion__las-vegas': 'destinations/las-vegas-mojave-outlook',
   'ways-to-work-together': 'field/luxury-lodge-sunset',
   'about': 'field/james-carter',
   'experience': 'field/g-img1494',
