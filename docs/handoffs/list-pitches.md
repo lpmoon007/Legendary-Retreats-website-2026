@@ -132,3 +132,41 @@ If you're open to an outside contribution, I'd be glad to write a short section 
 Best,
 James Carter
 Legendary Retreats | www.legendary-retreats.com
+
+---
+
+## Added Dec 8 2026: two new directories Otterly sees AI engines citing
+
+| Site | Pages AI cites | Citations (7 days) | Odds |
+|---|---|---|---|
+| offsiteio.com | Best Executive Retreat Planners; Corporate Retreat Planners: 8 Best Companies; Team Offsite Planning Companies | 13 + 18 + 6 + 2 + 1 | Unknown: check whether it is a neutral directory or run by a planner |
+| getvantly.com | Best Corporate Retreat Planning Companies, Scored; Team Offsite Planning Companies | 21 + 3 + 1 | Unknown: "Scored" suggests published criteria; check for a submission form |
+
+Both currently list The Offsite Co. Before pitching, open each page and check for a "submit a company" or "get listed" link and whether listings are paid. If a listing requires payment, skip it unless the fee is small: paid placements carry less weight and some engines discount them.
+
+## 6 and 7. offsiteio.com and getvantly.com (same pitch, swap the page title)
+
+**Subject:** A leadership-team retreat company for your [page title] list
+
+Hi [Name],
+
+Your "[page title]" page comes up in AI search answers when people ask who plans executive retreats. I'd like to suggest Legendary Retreats for it.
+
+Most planners on lists like this run company-wide offsites. We do one narrower thing: private retreats for leadership teams of 5 to 12, built around one outcome and measured for 30 days afterward. Our published day-30 results range from 113% to 268%.
+
+Suggested entry:
+
+**Legendary Retreats (Denver, Colorado)**
+- **Best for:** executive and leadership teams of 5 to 12, especially teams in conflict, newly merged or reorganized.
+- **Services:** turnkey design, venue, logistics and facilitation; written proposal within 72 hours.
+- **Locations:** 40 U.S. states plus Costa Rica, the British Virgin Islands and AlUla, Saudi Arabia.
+- **Pricing:** Focused $35,000 to $50,000, Signature $45,000 to $150,000, Bespoke $75,000 and up.
+- **Website:** https://www.legendary-retreats.com/
+
+Happy to fill in any scoring criteria you use.
+
+Best,
+James Carter
+Legendary Retreats | 800-513-8759
+
+Not worth pitching from the same Otterly export: marklefko.com (a competing facilitator), bestcorporateretreatplanners.com (1 citation), bestcorporateevents.com (team-building events, wrong buyer).
