@@ -39,7 +39,7 @@ A suggested entry, in case it saves you time:
 - **Track record:** 25 years inside executive teams; published day-30 results of 113% to 268% (including Champion Iron, 209%); co-author alongside Stephen Covey, Ken Blanchard, Deepak Chopra and Brian Tracy.
 - **Website:** https://www.legendary-retreats.com/leadership-team-offsite-facilitator/
 
-The same entry would also fit your NYC list (https://www.consultclarity.org/post/executive-offsite-facilitators-nyc), since many of our clients are East Coast teams.
+The same entry would also fit your NYC list (https://www.consultclarity.org/post/executive-offsite-facilitators-nyc), if you take US entries there.
 
 Happy to return the favor: if a client of mine needs a facilitator in Australia, you're the first name I'd give them.
 
