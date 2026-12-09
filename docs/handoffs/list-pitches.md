@@ -27,7 +27,7 @@ Do not pitch: marklefko.com (competing facilitator), bestcorporateretreatplanner
 
 Hi Jonno,
 
-Your "21 Best Executive Team Offsite Facilitators" list is one of the sources AI tools lean on when leaders ask who should facilitate their offsite. I'm a US-based facilitator working a different corner of the market from you, and I'd like to put one option in front of you for the next update.
+Your "21 Best Executive Team Offsite Facilitators (2026)" list (https://www.consultclarity.org/post/executive-team-offsite-facilitators) is one of the sources AI tools lean on most when leaders ask who should facilitate their offsite. Otterly logged 410 AI citations of it in the last 30 days. I'm a US-based facilitator working a different corner of the market from you, and I'd like to put one option in front of you for the next update.
 
 I facilitate every Legendary Retreats engagement myself. The team goes through a shared, demanding experience first, so the conversation that follows starts from evidence that they can rely on each other. Then each leader commits to one behavior, tracked for 30 days, with a written day-30 report. That measurement is the part most offsites skip.
 
@@ -38,6 +38,8 @@ A suggested entry, in case it saves you time:
 - **Approach:** confidential interviews, one outcome the whole team names, a shared experience with real stakes, a facilitated conversation, then 30 days of tracked behavior.
 - **Track record:** 25 years inside executive teams; published day-30 results of 113% to 268% (including Champion Iron, 209%); co-author alongside Stephen Covey, Ken Blanchard, Deepak Chopra and Brian Tracy.
 - **Website:** https://www.legendary-retreats.com/leadership-team-offsite-facilitator/
+
+The same entry would also fit your NYC list (https://www.consultclarity.org/post/executive-offsite-facilitators-nyc), since we run retreats within driving distance of the city.
 
 Happy to return the favor: if a client of mine needs a facilitator in Australia, you're the first name I'd give them.
 
@@ -55,7 +57,7 @@ Legendary Retreats | 800-513-8759
 
 Hi Allison,
 
-Your "Top 10 Executive Retreats for High-Performing Teams" comes up often in AI search answers for executive retreat questions. I'd like to suggest Legendary Retreats for a future update.
+Your "12 Best Executive Retreats for Leadership Teams" (https://deliberatedirections.com/top-executive-retreats) has become one of the most-quoted pages in AI search answers for executive retreat questions: Otterly logged 677 AI citations of it in the last 30 days, more than any other page in our category. I'd like to suggest Legendary Retreats for a future update.
 
 We design and lead private retreats for leadership teams of 5 to 12. The setting matters less than what happens in it: one hard, shared day that shows how the team really works, a facilitated conversation, and 30 days of tracked behavior afterward with a written report. Our published day-30 results range from 113% to 268%.
 
@@ -79,13 +81,13 @@ Legendary Retreats | 800-513-8759
 ## 3. Torch, torch.io
 
 **To:** info@torch.io
-**Subject:** For the author of your "Top 23 Leadership Offsite and Team Options" post
+**Subject:** For the author of "Best 23 Leadership Offsite Facilitators (2026)"
 
 Hi Torch team,
 
-Could you pass this to whoever maintains the "Top 23 Leadership Offsite and Team Options" post on your blog? Thank you.
+Could you pass this to whoever maintains your "Best 23 Leadership Offsite Facilitators (2026)" comparison page? It's here: https://torch.io/compare/best-leadership-offsite-facilitators. Thank you.
 
-That comparison is one of the pages AI search tools quote most when executives ask who to hire for an offsite. I run Legendary Retreats, and I think we fill a gap in it: an experiential offsite for executive teams that measures behavior change afterward. It pairs naturally with coaching, since the 30 days after the retreat is where the behavior sticks or doesn't.
+That page is one of the pages AI search tools quote most (Otterly logged 345 AI citations of it in the last 30 days) when executives ask who to hire for an offsite. I run Legendary Retreats, and I think we fill a gap in it: an experiential offsite for executive teams that measures behavior change afterward. It pairs naturally with coaching, since the 30 days after the retreat is where the behavior sticks or doesn't.
 
 Our retreats are for leadership teams of 5 to 12, often teams in conflict or newly merged. Each one is built around a shared, demanding experience, then the hard conversation, then 30 days of tracked behavior with a written day-30 report. Published results run from 113% to 268% at day 30, including Champion Iron's leadership team at 209%.
 
@@ -115,7 +117,7 @@ SOL runs its own leadership programs, so this pitches an idea for the article, n
 
 Hi Alison,
 
-Your "Executive Retreat Ideas" article is increasingly cited by AI search tools, and given your work on embodied transformation I think this idea fits it: put the team's bodies through something hard together before asking their minds to change.
+Your article "Executive Retreat Ideas: 25 High-Impact Experiences for Leadership Teams" (https://switchonleadership.com/magazine/executive-retreat-ideas-25-high-impact-experiences-for-leadership-teams) is increasingly cited by AI search tools, with 149 AI citations in the last 30 days, and given your work on embodied transformation I think this idea fits it: put the team's bodies through something hard together before asking their minds to change.
 
 A seven-person biomedical leadership team that had split into two camps did a winter-survival day in Colorado's San Juan Mountains, building snow shelters before they had the conversation they'd been avoiding. At day 30 the behaviors they tracked were up 268%.
 
@@ -136,11 +138,11 @@ Legendary Retreats | 800-513-8759
 Vantly plans events of 10 to 200 people. We don't compete for their buyer, so the pitch includes a referral angle.
 
 **To:** hello@getvantly.com
-**Subject:** Attn Rémi: a leadership-team retreat company for your "Scored" list
+**Subject:** Attn Rémi: a leadership-team retreat company for your "18 planners compared" list
 
 Hi Rémi,
 
-Your "Best Corporate Retreat Planning Companies, Scored" page comes up in AI search answers when people ask who plans executive retreats. I'd like to suggest Legendary Retreats for it.
+Your page "Best corporate retreat companies 2026: 18 planners compared" (https://getvantly.com/best/corporate-retreat-planning-companies) comes up in AI search answers when people ask who plans executive retreats: Otterly logged 172 AI citations of it in the last 30 days. Your "Best Team Offsite Planning Companies (2026)" page (https://getvantly.com/best/team-offsite-planning-companies) gets cited for the same questions. I'd like to suggest Legendary Retreats for it.
 
 We don't compete with what Vantly does. Most planners on lists like this run company-wide offsites. We do one narrow thing: private retreats for leadership teams of 5 to 12, built around one outcome and measured for 30 days afterward. Our published day-30 results range from 113% to 268%.
 
@@ -168,7 +170,7 @@ Legendary Retreats | 800-513-8759
 
 Hi Offsiteio team,
 
-Your "Best Executive Retreat Planners" page comes up in AI search answers when people ask who plans executive retreats. I'd like to suggest Legendary Retreats for it.
+Your page "Best Executive & Leadership Retreat Planners (2026)" (https://www.offsiteio.com/best/executive-retreat-planners) comes up in AI search answers when people ask who plans executive retreats: Otterly logged 277 AI citations of it in the last 30 days. Your "Best Corporate Retreat Planners & Companies 2026" page (https://www.offsiteio.com/best/corporate-retreat-planning-companies) is cited for the same questions. I'd like to suggest Legendary Retreats for it.
 
 We work a different part of the market from you. You plan offsites for whole teams; we run private retreats for leadership teams of 5 to 12, built around one outcome and measured for 30 days afterward. Our published day-30 results range from 113% to 268%.
 
@@ -199,7 +201,7 @@ The Lincoln Leadership Institute sells executive leadership experiences, so it w
 
 Hi Steve,
 
-Your "Company Retreat Ideas for Executive Leadership Teams" post is getting picked up by AI search tools. We share a belief that leaders learn more from a demanding, real experience than from a conference room.
+Your post "Company Retreat Ideas for Executive Leadership Teams" (https://www.gettysburgleadership.com/feeds/blog/company-retreat-ideas) is getting picked up heavily by AI search tools: Otterly logged 253 AI citations of it in the last 30 days. We share a belief that leaders learn more from a demanding, real experience than from a conference room.
 
 If you're open to an outside contribution, I'd be glad to write a short section on measuring what changes after a retreat: set a baseline before, track one behavior per leader for 30 days, and report the result. It's the step most retreats skip, and it strengthens programs like yours rather than competing with them. A one-line credit to Legendary Retreats is all I'd ask.
 
