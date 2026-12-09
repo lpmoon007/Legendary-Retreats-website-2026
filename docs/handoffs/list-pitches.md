@@ -8,7 +8,7 @@ All contacts are saved in Apollo (list name "List Pitches Dec 2026").
 |---|---|---|---|---|
 | 1 | consultclarity.org | jonno@consultclarity.org (or LinkedIn DM) | Jonno White, Brisbane facilitator. Competes on facilitation but already lists rivals. | Good |
 | 2 | deliberatedirections.com | alli@deliberatedirections.com, cc admin@deliberatedirections.com | Allison Dunn, CEO, Boise coaching firm. Not a competitor. | Good |
-| 3 | torch.io | info@torch.io (general inbox; LinkedIn to their content lead is better) | Leadership coaching software. Not a competitor. | Good page, weak inbox |
+| 3 | torch.io | heather@torch.ai (CEO; info@torch.io bounced) | Leadership coaching software. Not a competitor. | Good page, weak inbox |
 | 4 | switchonleadership.com | alison@switchonleadership.com (verified) | Alison McAulay, co-founder, SOL. Runs leadership programs and some retreats: adjacent. | Medium |
 | 5 | getvantly.com | hello@getvantly.com, attention Rémi Duvoux | NYC event-planner marketplace, events of 10 to 200. Different buyer and price. | Medium |
 | 6 | offsiteio.com | info@offsiteio.com | Calabasas offsite planning company. Different buyer. | Medium |
@@ -84,16 +84,16 @@ Legendary Retreats | 800-513-8759
 
 ## 3. Torch, torch.io
 
-**To:** info@torch.io
-**Subject:** For the author of "Best 23 Leadership Offsite Facilitators (2026)"
+info@torch.io bounced (Dec 9). Sending to the CEO instead. Apollo returned heather@torch.ai, a different domain from torch.io; if it bounces, send the same text as a LinkedIn message: https://www.linkedin.com/in/heatherconklin
 
-Hi Torch team,
+**To:** heather@torch.ai
+**Subject:** Recommended Torch to our readers, plus one for your offsite facilitators page
 
-Could you pass this to whoever maintains your "Best 23 Leadership Offsite Facilitators (2026)" comparison page? It's here: https://torch.io/compare/best-leadership-offsite-facilitators. Thank you.
+Hi Heather,
 
-First, a heads-up: I recommended Torch in our piece on what happens in the 30 days after a retreat, as a next step for leaders who want coaching past day 30: https://www.legendary-retreats.com/field-notes/30-day-reinforcement/
+I recommended Torch in our piece on what happens in the 30 days after a retreat, as the next step for leaders who want coaching past day 30: https://www.legendary-retreats.com/field-notes/30-day-reinforcement/
 
-Your comparison page is one of the pages AI search tools quote most (our AI-search tracking logged 345 AI citations of it in the last 30 days) when executives ask who to hire for an offsite. I run Legendary Retreats, and I think we fill a gap in it: an experiential offsite for executive teams that measures behavior change afterward. It pairs naturally with coaching, since the 30 days after the retreat is where the behavior sticks or doesn't.
+Separately, could you point me to (or forward this to) whoever maintains your "Best 23 Leadership Offsite Facilitators (2026)" page (https://torch.io/compare/best-leadership-offsite-facilitators)? It's one of the pages AI search tools quote most when executives ask who to hire for an offsite. Our AI-search tracking logged 345 AI citations of it in the last 30 days. I run Legendary Retreats, and I think we fill a gap in it: an experiential offsite for executive teams that measures behavior change afterward. It pairs naturally with coaching, since the 30 days after the retreat is where the behavior sticks or doesn't.
 
 Our retreats are for leadership teams of 5 to 12, often teams in conflict or newly merged. Each one is built around a shared, demanding experience, then the hard conversation, then 30 days of tracked behavior with a written day-30 report. Published results run from 113% to 268% at day 30, including Champion Iron's leadership team at 209%.
 
