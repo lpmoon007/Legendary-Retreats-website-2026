@@ -8,7 +8,7 @@ All contacts are saved in Apollo (list name "List Pitches Dec 2026").
 |---|---|---|---|---|
 | 1 | consultclarity.org | jonno@consultclarity.org (or LinkedIn DM) | Jonno White, Brisbane facilitator. Competes on facilitation but already lists rivals. | Good |
 | 2 | deliberatedirections.com | alli@deliberatedirections.com, cc admin@deliberatedirections.com | Allison Dunn, CEO, Boise coaching firm. Not a competitor. | Good |
-| 3 | torch.io | heather@torch.ai (CEO; info@torch.io bounced) | Leadership coaching software. Not a competitor. | Good page, weak inbox |
+| 3 | torch.io | LinkedIn to Heather Conklin, CEO (both emails bounced) | Leadership coaching software. Not a competitor. | Good page, weak inbox |
 | 4 | switchonleadership.com | alison@switchonleadership.com (verified) | Alison McAulay, co-founder, SOL. Runs leadership programs and some retreats: adjacent. | Medium |
 | 5 | getvantly.com | hello@getvantly.com, attention Rémi Duvoux | NYC event-planner marketplace, events of 10 to 200. Different buyer and price. | Medium |
 | 6 | offsiteio.com | info@offsiteio.com | Calabasas offsite planning company. Different buyer. | Medium |
@@ -84,9 +84,11 @@ Legendary Retreats | 800-513-8759
 
 ## 3. Torch, torch.io
 
-info@torch.io bounced (Dec 9). Sending to the CEO instead. Apollo returned heather@torch.ai, a different domain from torch.io; if it bounces, send the same text as a LinkedIn message: https://www.linkedin.com/in/heatherconklin
+Email is dead for Torch: info@torch.io and heather@torch.ai both bounced (Dec 9; torch.ai belongs to a different company). Send by LinkedIn to Heather Conklin, CEO: https://www.linkedin.com/in/heatherconklin
 
-**To:** heather@torch.ai
+**LinkedIn connection note (under 300 characters):** Hi Heather, I recommended Torch to our readers as the coaching next step after a leadership retreat. Separately, I'd like to suggest Legendary Retreats for your Best 23 Leadership Offsite Facilitators page. Could I send you the details?
+
+**Full message once connected (or by InMail):**
 **Subject:** Recommended Torch to our readers, plus one for your offsite facilitators page
 
 Hi Heather,
