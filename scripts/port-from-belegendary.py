@@ -381,8 +381,11 @@ PAGE_EXTRAS = {
     'how-to-plan-a-leadership-retreat': [('If you’re the one organizing it', 'lr-how-leadership-retreat.html', 'after')],
     'how-to-plan-an-executive-offsite': [('Who should be in the room', 'lr-how-executive-offsite.html', 'after')],
     'leadership-team-offsite-facilitator': [('Internal or external?', 'lr-how-offsite-facilitator.html', 'after')],
-    'why-leadership-offsites-dont-stick': [('Why the energy fades', 'lr-how-offsites-stick.html', 'after')],
+    'why-leadership-offsites-dont-stick': [('Why the energy fades', 'lr-how-offsites-stick.html', 'after'),
+                                           ('How Legendary Retreats makes an offsite stick', 'further-offsites-stick.html', 'after')],
 }
+# The agenda page's 'Further reading' block (extras/further-agenda.html) sits before
+# the CTA in the deployed file; it has no section anchor, so re-add it by hand after a re-port.
 
 
 # Small page-specific CSS fixes.
