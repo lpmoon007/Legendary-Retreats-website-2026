@@ -29,7 +29,7 @@ Hi Jonno,
 
 I cited your "50 Powerful Objectives for Leadership Retreats" in our guide to the questions to answer before an executive retreat; it's here: https://www.legendary-retreats.com/field-notes/questions-before-executive-retreat/. It's the best list I've found for a team that can't yet name its outcome.
 
-Separately, your "21 Best Executive Team Offsite Facilitators (2026)" list (https://www.consultclarity.org/post/executive-team-offsite-facilitators) is one of the sources AI tools lean on most when leaders ask who should facilitate their offsite. our AI-search tracking logged 410 AI citations of it in the last 30 days. I'm a US-based facilitator working a different corner of the market from you, and I'd like to put one option in front of you for the next update.
+Separately, your "21 Best Executive Team Offsite Facilitators (2026)" list (https://www.consultclarity.org/post/executive-team-offsite-facilitators) is one of the sources AI tools lean on most when leaders ask who should facilitate their offsite. Our AI-search tracking logged 410 AI citations of it in the last 30 days. I'm a US-based facilitator working a different corner of the market from you, and I'd like to put one option in front of you for the next update.
 
 I facilitate every Legendary Retreats engagement myself. The team goes through a shared, demanding experience first, so the conversation that follows starts from evidence that they can rely on each other. Then each leader commits to one behavior, tracked for 30 days, with a written day-30 report. That measurement is the part most offsites skip.
 
