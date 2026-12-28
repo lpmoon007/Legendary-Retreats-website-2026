@@ -17,7 +17,7 @@ These pages are what AI engines quote when buyers ask who to hire. Getting into 
 
 | # | Page | Cites | What it is | Ask |
 |---|---|---|---|---|
-| 1 | marklefko.com/executive-offsite-facilitators | 721 | Lefko's "13 Executive Offsite Facilitators and Firms" | Add LR as the experiential option. You already link to Lefko from LR, so lead with that. He is a competitor, so odds are moderate, but this page is the main reason you're absent from the facilitator prompts. |
+| 1 | (dropped: not pitching) marklefko.com/executive-offsite-facilitators | 721 | Lefko's "13 Executive Offsite Facilitators and Firms" | Add LR as the experiential option. You already link to Lefko from LR, so lead with that. He is a competitor, so odds are moderate, but this page is the main reason you're absent from the facilitator prompts. |
 | 2 | culturevitale.com/companies/leadership-retreats/ | 221 | Provider directory | Submit a listing. Check for a "list your company" path. |
 | 3 | culturevitale.com/companies/locations/united-states/leadership-offsite-facilitation/ | 210 | Same directory, US facilitation category | Same submission, in both categories |
 | 4 | vendordirectory.shrm.org (Team Building & Retreats) | 216 | SHRM's vendor directory for HR buyers | Paid listing. Price it before deciding. HR is a real buying path for executive retreats. |
@@ -78,6 +78,6 @@ Lefko has almost no real backlinks: his best linking domain has an Authority Sco
 
 ## Suggested order
 
-1. Weeks 1 to 2: Tier 1 #1 to #8, plus Tier 5.
+1. Weeks 1 to 2: Tier 1 #2 to #8, plus Tier 5.
 2. Weeks 2 to 4: Tier 2, plus the facilitator page.
 3. Ongoing: Tier 3 journalist requests weekly and Tier 4 podcasts twice a month.

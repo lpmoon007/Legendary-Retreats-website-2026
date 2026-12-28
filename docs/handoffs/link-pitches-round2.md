@@ -7,11 +7,12 @@ Citation counts are Otterly AI citations from Nov 28 to Dec 27, US.
 2. Find the author and contact email. Look for an author byline, the contact page or a "suggest a listing" link. Use Apollo if needed: confirm the credit spend first and add contacts to "List Pitches Dec 2026".
 3. If the page has a submission form, use the form and skip the email.
 
+Not pitched: marklefko.com (competing facilitator). The facilitator list page on our own site covers those prompts instead.
+
 Send from your own inbox, one at a time. Follow up once after 7 days, then stop. Log replies in HubSpot.
 
 | # | Site | Type | Odds | Note |
 |---|---|---|---|---|
-| 1 | marklefko.com | Competitor's list | Low to medium | Round 1 said don't pitch. See the note at #1. |
 | 2-3 | culturevitale.com | Directory | Good | Submission, not a pitch |
 | 4 | vendordirectory.shrm.org | Paid directory | Certain, if paid | Get the price first |
 | 5 | executiveretreatlist.com | Directory | Good | Submission, plus an offer for the cost guide |
@@ -41,31 +42,6 @@ Send from your own inbox, one at a time. Follow up once after 7 days, then stop.
 
 **Short description (directory fields, about 50 words):**
 Legendary Retreats designs and facilitates experiential retreats for US executive teams. Each retreat pairs a shared, demanding experience with a facilitated conversation, then tracks each leader's committed behavior for 30 days, with a written day-30 report. Published results range from 113% to 268%. Best for teams that are split, in conflict, or newly merged.
-
----
-
-## 1. Mark Lefko, marklefko.com (721 cites)
-
-**The page:** "13 Executive Offsite Facilitators and Firms to Consider in 2026", https://marklefko.com/executive-offsite-facilitators
-
-**Why pitch it despite the round-1 rule:** it's the single biggest reason you lose the facilitator prompts (best leadership offsite facilitators: LR 0, Lefko 17). His list already includes other firms, and LR now links to him. The risk is small: the worst case is no reply. The counter-argument is that a competitor's list is his marketing, and he has little reason to add a rival. Your call. If you skip it, the facilitator page on your own site is the substitute.
-
-**To:** Mark Lefko (contact page on marklefko.com)
-**Subject:** A different kind of offsite for your facilitators list
-
-Hi Mark,
-
-Your "13 Executive Offsite Facilitators and Firms to Consider" (https://marklefko.com/executive-offsite-facilitators) is the page AI tools quote most when executives ask who should run their offsite. Our AI-search tracking logged 721 citations of it in the last 30 days. It's also one we point readers to: we link to you from our own comparison of executive retreat companies (https://www.legendary-retreats.com/best-executive-retreat-companies/).
-
-We work a different corner from you. You're the choice for a CEO who wants a seasoned strategic-planning facilitator in a boardroom. We take teams that can't get to strategy yet because trust is broken: we put them through a shared, demanding experience outdoors first, then facilitate the conversation and track each leader's behavior for 30 days.
-
-If you're open to including an experiential option, a suggested entry is below. And when a prospect of ours really needs strategic-planning facilitation rather than a reset, I'm glad to send them your way.
-
-[Standard entry]
-
-Best,
-James Carter
-Legendary Retreats | 800-513-8759
 
 ---
 
