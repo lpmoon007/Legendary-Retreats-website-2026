@@ -100,6 +100,7 @@ const MAP = {
   'Procurement': '/procurement/',
   'How We Measure': '/how-we-measure/',
   'Best Executive Retreat Companies': '/best-executive-retreat-companies/',
+  'Best Executive Offsite Facilitators': '/best-executive-offsite-facilitators/',
   'Executive Retreat Worth It': '/is-an-executive-retreat-worth-it/',
   'Best Adventure Executive Retreat Companies': '/best-adventure-executive-retreat-companies/',
   'Executive Retreats Near National Parks': '/executive-retreats-near-national-parks/',
